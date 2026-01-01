@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Playground</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h3>Array Playground</h3>
+
+    <input type="text" id="userValue" placeholder="Type any value">
+
+    <div class="controls">
+        <button onclick="addLast()">Add Last</button>
+        <button onclick="addFirst()">Add First</button>
+        <button onclick="removeLast()">Remove Last</button>
+        <button onclick="removeFirst()">Remove First</button>
+        <button onclick="cutItem()">Splice</button>
+    </div>
+
+    <p>Current Array : <span id="showArray">[]</span></p>
+    <p>Action Result : <span id="showResult"></span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
